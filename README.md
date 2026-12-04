@@ -55,6 +55,7 @@
 * **[Sender Score](https://www.senderscore.org/)** – Measure reputation of your sending IP.
 * **[Litmus](https://www.litmus.com/)** – Email previews, testing, and analytics.
 * **[Postmark](https://postmarkapp.com/)** – Reliable transactional email with high deliverability.
+* **[EmailBench](https://emailbench.dev/)** – Continuous IMAP TLS 993 deliverability, P50 arrival latency, and 50k/mo pricing benchmark across 6 transactional email APIs.
 
 ## Templates & Design
 
