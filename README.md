@@ -55,6 +55,7 @@
 * **[Sender Score](https://www.senderscore.org/)** – Measure reputation of your sending IP.
 * **[Litmus](https://www.litmus.com/)** – Email previews, testing, and analytics.
 * **[Postmark](https://postmarkapp.com/)** – Reliable transactional email with high deliverability.
+* **[BuyerNova Free Deliverability Tools](https://buyernova.com/tools)** – Free online MX, SPF, DKIM, and DMARC checker plus SPF/DMARC DNS record generator (no signup required).
 
 ## Templates & Design
 
