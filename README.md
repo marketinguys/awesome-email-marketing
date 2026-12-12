@@ -39,6 +39,7 @@
 * **[Moosend](https://moosend.com/)** – Easy-to-use marketing automation.
 * **[Drip](https://www.drip.com/)** – E-commerce focused email automation.
 * **[Mailjet](https://www.mailjet.com/)** – Collaborative email creation and workflows.
+* **[MCPMails](https://mcpmails.com/)** – Remote MCP server and HTTP x402 router combining custom-domain Stalwart email fleets with automated physical USPS direct mail (postcards, First-Class & Certified Mail, EDDM drops).
 
 ## Email Copywriting & AI Tools
 
