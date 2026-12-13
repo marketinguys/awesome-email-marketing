@@ -55,6 +55,7 @@
 * **[Sender Score](https://www.senderscore.org/)** – Measure reputation of your sending IP.
 * **[Litmus](https://www.litmus.com/)** – Email previews, testing, and analytics.
 * **[Postmark](https://postmarkapp.com/)** – Reliable transactional email with high deliverability.
+* **[Dmarcor](https://dmarcor.com/)** – DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards. From $19/month, 30-day free trial.
 
 ## Templates & Design
 
