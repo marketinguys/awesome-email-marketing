@@ -39,6 +39,7 @@
 * **[Moosend](https://moosend.com/)** – Easy-to-use marketing automation.
 * **[Drip](https://www.drip.com/)** – E-commerce focused email automation.
 * **[Mailjet](https://www.mailjet.com/)** – Collaborative email creation and workflows.
+* **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for inbox triage, lead response, qualification, booking, and CRM workflow automation with human oversight.
 
 ## Email Copywriting & AI Tools
 
