@@ -39,6 +39,7 @@
 * **[Moosend](https://moosend.com/)** – Easy-to-use marketing automation.
 * **[Drip](https://www.drip.com/)** – E-commerce focused email automation.
 * **[Mailjet](https://www.mailjet.com/)** – Collaborative email creation and workflows.
+* **[traxy](https://traxy.ai/)** - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
 
 ## Email Copywriting & AI Tools
 
