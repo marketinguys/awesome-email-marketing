@@ -47,6 +47,7 @@
 * **[Smartwriter](https://www.smartwriter.ai/)** – Personalized outreach with AI.
 * **[Jasper](https://www.jasper.ai/)** – Templates for marketing emails and newsletters.
 * **[Flowrite](https://www.flowrite.com/)** – Write complete emails from short prompts.
+* **[Autotouch AI](https://www.autotouch.ai/)** – AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, 2-way Attio & HubSpot sync, and Connected Apps MCP.
 
 ## Deliverability & Testing
 
