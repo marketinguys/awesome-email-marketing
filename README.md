@@ -55,6 +55,7 @@
 * **[Sender Score](https://www.senderscore.org/)** – Measure reputation of your sending IP.
 * **[Litmus](https://www.litmus.com/)** – Email previews, testing, and analytics.
 * **[Postmark](https://postmarkapp.com/)** – Reliable transactional email with high deliverability.
+* **[Autentify Verify](https://autentify.io/email-verifier/)** – Email verification for single addresses, CSV lists and an HTTP API: catch-all, disposable and non-existent mailbox detection; inconclusive results not charged, free credits to start.
 
 ## Templates & Design
 
