@@ -55,6 +55,7 @@
 * **[Sender Score](https://www.senderscore.org/)** – Measure reputation of your sending IP.
 * **[Litmus](https://www.litmus.com/)** – Email previews, testing, and analytics.
 * **[Postmark](https://postmarkapp.com/)** – Reliable transactional email with high deliverability.
+* **[Outbound Index Spam-Trigger & Deliverability Tools](https://www.theoutboundindex.com/guides/cold-email-spam-checker)** – Free browser-side cold email spam-trigger & readability grader (120 phrases) plus live SPF/DKIM/DMARC bulk-sender checker.
 
 ## Templates & Design
 
