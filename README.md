@@ -35,6 +35,7 @@
 ## Email Automation Tools
 
 * **[Mailchimp](https://mailchimp.com/)** – All-in-one marketing automation and email service.
+* **[EmailMarketingSoftware.ai](https://emailmarketingsoftware.ai/)** – Side-by-side comparison directory of email marketing platforms, automation workflows, and pricing tiers.
 * **[ActiveCampaign](https://www.activecampaign.com/)** – Email, automation, and CRM in one.
 * **[Moosend](https://moosend.com/)** – Easy-to-use marketing automation.
 * **[Drip](https://www.drip.com/)** – E-commerce focused email automation.
