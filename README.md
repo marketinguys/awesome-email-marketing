@@ -50,6 +50,7 @@
 
 ## Deliverability & Testing
 
+* **[UtterVerify list cleaning toolkit](https://utterverify.com/resources/)** – Compare contact IDs and cleared email cells with a free Excel template and sample CSV files.
 * **[Mail-Tester](https://www.mail-tester.com/)** – Check your spam score and improve deliverability.
 * **[GlockApps](https://glockapps.com/)** – Deliverability and inbox placement testing.
 * **[Sender Score](https://www.senderscore.org/)** – Measure reputation of your sending IP.
